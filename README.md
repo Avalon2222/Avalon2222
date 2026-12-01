@@ -5,6 +5,10 @@
 </p>
 
 <p align="center">
+  <a href="https://adammucoffa.com"><b>🌐 adammucoffa.com</b></a> · the front door: three flagship builds, one page
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
   <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly" />
