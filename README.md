@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://adammucoffa.com"><b>🌐 adammucoffa.com</b></a> · the front door: three flagship builds, one page
+  <a href="https://adammucoffa.com"><b>🌐 adammucoffa.com</b></a> · the front door: four flagship builds, one page
 </p>
 
 <p align="center">
@@ -34,6 +34,18 @@ Every project ships with a built-in **learning mode**, because a chart you can't
 ## The portfolio
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://aquarius.adammucoffa.com">
+        <img src="https://raw.githubusercontent.com/Avalon2222/dc-impact-dashboard/main/docs/screenshots/aquarius/home.webp" alt="Aquarius" />
+      </a>
+      <h3 align="center"><a href="https://github.com/Avalon2222/dc-impact-dashboard">🌊 aquarius</a></h3>
+      <p align="center"><a href="https://aquarius.adammucoffa.com"><b>▶ Live app</b></a> · <a href="https://github.com/Avalon2222/dc-impact-dashboard">Code</a> · <a href="https://dc-impact-dashboard.streamlit.app">Model lab</a></p>
+      <p align="center"><b>Where the cloud touches the ground.</b></p>
+      <p>The cloud is a place, and it is thirsty. A living atlas of the world's data centers: 3,722 sites in 120 countries on a globe lit by the real sun, each with its own page, a 3D model built from its mapped footprint, the power it draws, the water it drinks, six physical risks and every source behind the numbers. Seventeen power grids and a global heat map arrive live. An AI guide answers from the data and shows its evidence, and a siting studio scores any point on Earth for the next one. Every figure says whether it is live, reported or estimated, and estimates always carry their range.</p>
+      <p align="center"><code>Next.js</code> <code>TypeScript</code> <code>MapLibre GL</code> <code>Three.js</code> <code>WebGL shaders</code> <code>Python pipeline</code> <code>DuckDB</code> <code>Vercel</code></p>
+    </td>
+  </tr>
   <tr>
     <td colspan="2" valign="top">
       <a href="https://eye-of-garuda.vercel.app">
@@ -96,16 +108,6 @@ Every project ships with a built-in **learning mode**, because a chart you can't
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Avalon2222/dc-impact-dashboard">
-        <img src="https://raw.githubusercontent.com/Avalon2222/dc-impact-dashboard/main/docs/screenshots/01_peta.png" alt="Data Center Impact Dashboard" />
-      </a>
-      <h3 align="center"><a href="https://github.com/Avalon2222/dc-impact-dashboard">🏭 dc-impact-dashboard</a></h3>
-      <p align="center"><a href="https://dc-impact-dashboard.streamlit.app"><b>▶ Live app</b></a> · <a href="https://github.com/Avalon2222/dc-impact-dashboard">Code</a></p>
-      <p align="center"><b>The machines are thirsty.</b></p>
-      <p>An interactive map exposing how much electricity and water Indonesia's data centers devour, and how many residents end up sharing the bill. Under the hood: a DuckDB database with a live SQL explorer, a weekly data pipeline, a climate-to-PUE model trained on Google's and Meta's own disclosures, and a FastAPI service. Tweak the assumptions, watch the numbers move.</p>
-      <p align="center"><code>Python</code> <code>DuckDB</code> <code>scikit-learn</code> <code>FastAPI</code> <code>Streamlit</code></p>
-    </td>
-    <td width="50%" valign="top">
       <a href="https://github.com/Avalon2222/btc-news-volatility">
         <img src="https://raw.githubusercontent.com/Avalon2222/btc-news-volatility/main/docs/screenshots/02_hover.png" alt="Bitcoin vs World News" />
       </a>
@@ -115,8 +117,6 @@ Every project ships with a built-in **learning mode**, because a chart you can't
       <p>An interactive chart that flags Bitcoin's wildest days and drags the usual suspects to the table: Trump, the Fed, wars, regulators, collapsing exchanges. Hover for the motive, click for the evidence.</p>
       <p align="center"><code>Python</code> <code>Plotly</code> <code>Streamlit</code></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Avalon2222/indonesia-defense-gis">
         <img src="https://raw.githubusercontent.com/Avalon2222/indonesia-defense-gis/main/docs/screenshots/01_peta.png" alt="Indonesia Defense WebGIS" />
@@ -127,6 +127,8 @@ Every project ships with a built-in **learning mode**, because a chart you can't
       <p>A WebGIS of Indonesia's defense geography: TNI bases, outermost islands, sea lanes and foreign bases in the region on one map, with range rings and nearest-base analysis. Public data only, no state secrets harmed.</p>
       <p align="center"><code>Python</code> <code>Folium</code> <code>Streamlit</code></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Avalon2222/ring-of-fire-pulse">
         <img src="https://raw.githubusercontent.com/Avalon2222/ring-of-fire-pulse/main/docs/screenshots/01_peta.png" alt="The Pulse of the Ring of Fire" />
@@ -137,8 +139,6 @@ Every project ships with a built-in **learning mode**, because a chart you can't
       <p>A live map of Indonesia's earthquakes and volcanoes, fed by public BMKG, USGS and MAGMA feeds: magnitude, depth and timing patterns, Gutenberg–Richter b-values, and volcano alert levels. Not an early-warning system, just the pulse made visible.</p>
       <p align="center"><code>Python</code> <code>Folium</code> <code>Plotly</code> <code>Streamlit</code></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Avalon2222/who-owns-the-sky">
         <img src="https://raw.githubusercontent.com/Avalon2222/who-owns-the-sky/main/docs/screenshots/01_peta.png" alt="Who Owns the Sky" />
@@ -149,6 +149,8 @@ Every project ships with a built-in **learning mode**, because a chart you can't
       <p>A live map of every aircraft over Indonesia from public ADS-B data (OpenSky Network), with a heatmap of the busiest corridors and a running answer to one question: who owns the sky right now?</p>
       <p align="center"><code>Python</code> <code>Folium</code> <code>Plotly</code> <code>Streamlit</code></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Avalon2222/follow-the-money">
         <img src="https://raw.githubusercontent.com/Avalon2222/follow-the-money/main/docs/screenshots/01_peta.png" alt="Follow the Money" />
@@ -159,8 +161,6 @@ Every project ships with a built-in **learning mode**, because a chart you can't
       <p>An interactive dashboard of regional government finances across 38 Indonesian provinces: where the money comes from, where it goes, and how the map flips the moment you divide by population. Public data, no spin.</p>
       <p align="center"><code>Python</code> <code>Folium</code> <code>Plotly</code> <code>Streamlit</code></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Avalon2222/btc-whale-watch">
         <img src="https://raw.githubusercontent.com/Avalon2222/btc-whale-watch/main/docs/screenshots/01_linimasa.png" alt="Bitcoin Whale Watch" />
@@ -171,6 +171,8 @@ Every project ships with a built-in **learning mode**, because a chart you can't
       <p>Tracks giant Bitcoin transactions straight from the public blockchain, lines them up against 5-minute price candles, and asks the honest question: do whales move the price, or just follow it?</p>
       <p align="center"><code>Python</code> <code>Plotly</code> <code>Streamlit</code></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Avalon2222/roof-vs-paycheck">
         <img src="https://raw.githubusercontent.com/Avalon2222/roof-vs-paycheck/main/docs/screenshots/01_years_to_own.png" alt="Roof vs Paycheck" />
@@ -181,8 +183,6 @@ Every project ships with a built-in **learning mode**, because a chart you can't
       <p>Puts the 2026 minimum wage of 13 Indonesian cities next to the price of a roof in the same city: subsidised house, second-hand house, studio, boarding room, rented house. Counts the years of saving each one takes, then asks whether a mortgage beats renting once the equity is counted.</p>
       <p align="center"><code>Python</code> <code>Plotly</code> <code>Streamlit</code></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Avalon2222/the-air-we-breathe">
         <img src="https://raw.githubusercontent.com/Avalon2222/the-air-we-breathe/main/docs/screenshots/01_peta.png" alt="The Air We Breathe" />
@@ -193,6 +193,8 @@ Every project ships with a built-in **learning mode**, because a chart you can't
       <p>A live PM2.5 map of Greater Jakarta from free Open-Meteo data, scored on Indonesia's ISPU and the US AQI, with hourly and weather patterns and a tomorrow forecast from a small ML model that is backtested against persistence and admits when it loses.</p>
       <p align="center"><code>Python</code> <code>scikit-learn</code> <code>Folium</code> <code>Plotly</code> <code>Streamlit</code></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Avalon2222/burning-archipelago">
         <img src="https://raw.githubusercontent.com/Avalon2222/burning-archipelago/main/docs/screenshots/01_titik_api.png" alt="The Burning Archipelago" />
@@ -203,8 +205,6 @@ Every project ships with a built-in **learning mode**, because a chart you can't
       <p>A live map of this week's NASA FIRMS fire detections laid over two decades of Global Forest Watch tree cover loss, province by province. Which provinces are burning now, which ones already lost their forest, and how little the two maps overlap.</p>
       <p align="center"><code>Python</code> <code>numpy</code> <code>Folium</code> <code>Plotly</code> <code>Streamlit</code></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Avalon2222/talk-to-the-data">
         <img src="https://raw.githubusercontent.com/Avalon2222/talk-to-the-data/main/docs/screenshots/01_chat.png?v=20261130" alt="Talk to the Data" />
@@ -215,6 +215,8 @@ Every project ships with a built-in **learning mode**, because a chart you can't
       <p>One chatbot over the other twenty-five projects in this portfolio, 73 datasets in all. Ask in plain English or Indonesian; a language model turns the question into a structured query, pandas computes the answer, Plotly draws it, and the exact rows it came from ship with every reply. The whole interface switches between English and Indonesian, wrapped in a dark console theme. No invented numbers: if the data can't answer, it says so.</p>
       <p align="center"><code>Python</code> <code>pandas</code> <code>Plotly</code> <code>Streamlit</code> <code>LLM tool calling</code></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Avalon2222/global-conflict-tracker">
         <img src="https://raw.githubusercontent.com/Avalon2222/global-conflict-tracker/main/docs/screenshots/01_peta.png" alt="Global Conflict Tracker" />
@@ -225,8 +227,6 @@ Every project ships with a built-in **learning mode**, because a chart you can't
       <p>Every armed conflict on Earth since 1989, from 434,000 UCDP events: a casualty map, trends by type of violence and region, and a drill-down for every country. Where wars happen, how deadly they are, and which way they are heading.</p>
       <p align="center"><code>Python</code> <code>pandas</code> <code>Plotly</code> <code>Streamlit</code></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Avalon2222/who-watches-indonesia">
         <img src="https://raw.githubusercontent.com/Avalon2222/who-watches-indonesia/main/docs/screenshots/01_live_map.png" alt="Who Watches Indonesia" />
@@ -237,6 +237,8 @@ Every project ships with a built-in **learning mode**, because a chart you can't
       <p>A live satellite tracker over Indonesia built from public orbital elements: Indonesian satellites versus foreign ones, which countries' military and imaging satellites pass overhead most often, at what hour, and which geostationary ones never leave. Orbital mechanics in pure numpy.</p>
       <p align="center"><code>Python</code> <code>sgp4</code> <code>numpy</code> <code>Plotly</code> <code>Streamlit</code></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Avalon2222/strait-watch">
         <img src="https://raw.githubusercontent.com/Avalon2222/strait-watch/main/docs/screenshots/01_peta.png" alt="Strait Watch" />
@@ -247,8 +249,6 @@ Every project ships with a built-in **learning mode**, because a chart you can't
       <p>A live AIS map of ships in the Strait of Malacca, plus daily satellite-AIS transit counts since 2019 for Malacca and Indonesia's archipelagic sea lanes. Tankers, flags, chokepoints, the bases watching them, and the days traffic broke pattern.</p>
       <p align="center"><code>Python</code> <code>WebSocket</code> <code>Folium</code> <code>Plotly</code> <code>Streamlit</code></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Avalon2222/blackout-watch">
         <img src="https://raw.githubusercontent.com/Avalon2222/blackout-watch/main/docs/screenshots/01_peta.png" alt="Blackout Watch" />
@@ -259,6 +259,8 @@ Every project ships with a built-in **learning mode**, because a chart you can't
       <p>A map and timeline of 1,888 deliberate internet shutdowns in 97 countries since 2016: who cut the cord, during which protest, war or exam, and what they claimed afterwards. With live outage detection from IODA and a cross-check against armed-conflict casualties.</p>
       <p align="center"><code>Python</code> <code>pandas</code> <code>Plotly</code> <code>Streamlit</code></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Avalon2222/cut-the-cable">
         <img src="https://raw.githubusercontent.com/Avalon2222/cut-the-cable/main/docs/screenshots/01_peta.png" alt="Cut the Cable" />
@@ -269,8 +271,6 @@ Every project ships with a built-in **learning mode**, because a chart you can't
       <p>Every submarine internet cable that lands in Indonesia, on one map, with a what-if simulator: cut a cable, knock out a landing station, or hit one stretch of sea, and see which coastal towns lose their route to the world. Graph theory on public TeleGeography data.</p>
       <p align="center"><code>Python</code> <code>networkx</code> <code>Plotly</code> <code>Streamlit</code></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Avalon2222/disinfo-radar">
         <img src="https://raw.githubusercontent.com/Avalon2222/disinfo-radar/main/docs/screenshots/01_radar.png" alt="Disinfo Radar" />
@@ -281,6 +281,8 @@ Every project ships with a built-in **learning mode**, because a chart you can't
       <p>A radar for Indonesian disinformation built on thousands of public fact-check articles: TF-IDF and NMF sort the hoaxes into topics, track which ones are rising, watch scams overtake chain messages, and find the closest debunked claim for any new one. No model bigger than scikit-learn.</p>
       <p align="center"><code>Python</code> <code>scikit-learn</code> <code>NLP</code> <code>Plotly</code> <code>Streamlit</code></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Avalon2222/who-uses-palantir">
         <img src="https://raw.githubusercontent.com/Avalon2222/who-uses-palantir/main/docs/screenshots/01_peta.png" alt="Who Uses Palantir" />
@@ -291,8 +293,6 @@ Every project ships with a built-in **learning mode**, because a chart you can't
       <p>A world map of the armies, spy agencies, police forces and hospitals that run on Palantir: 48 agencies in 19 countries plus NATO, Europol and the WFP, 26 controversies, every row with a source. Revenue split pulled straight from Palantir's SEC 10-K filings shows where the money really comes from.</p>
       <p align="center"><code>Python</code> <code>pandas</code> <code>SEC EDGAR</code> <code>Plotly</code> <code>Streamlit</code></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Avalon2222/palantir-contracts">
         <img src="https://raw.githubusercontent.com/Avalon2222/palantir-contracts/main/docs/screenshots/01_peta.png" alt="Follow the Contracts" />
@@ -303,6 +303,8 @@ Every project ships with a built-in **learning mode**, because a chart you can't
       <p>Every US federal contract action and UK public-sector award to Palantir, pulled from USAspending and Contracts Finder: $6.1B from Washington, £376M from Whitehall, mapped by agency, sector and year. Two-thirds is defense, half of it landed in the last two years, and the "$10 billion" Army deal is only 16% obligated so far.</p>
       <p align="center"><code>Python</code> <code>pandas</code> <code>REST APIs</code> <code>Plotly</code> <code>Streamlit</code></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Avalon2222/pltr-war-index">
         <img src="https://raw.githubusercontent.com/Avalon2222/pltr-war-index/main/docs/screenshots/01_grafik.png" alt="PLTR War Index" />
@@ -313,8 +315,6 @@ Every project ships with a built-in **learning mode**, because a chart you can't
       <p>Does Palantir stock rise when the bombs fall? A finance-grade event study across 48 invasions, escalations, US strikes and ceasefires since the 2020 IPO, with a market model, abnormal returns and a 1,000-draw placebo test. Verdict: on average, no. Ukraine 2022 and Iran 2026 each added 22% over the market, and the market still prices PLTR like an AI stock, not a weapons maker.</p>
       <p align="center"><code>Python</code> <code>pandas</code> <code>Event study</code> <code>Plotly</code> <code>Streamlit</code></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Avalon2222/ontology-playground">
         <img src="https://raw.githubusercontent.com/Avalon2222/ontology-playground/main/docs/screenshots/01_ontology.png" alt="Ontology Playground" />
@@ -325,7 +325,9 @@ Every project ships with a built-in **learning mode**, because a chart you can't
       <p>What Palantir actually sells, rebuilt small: a Foundry-style ontology over Indonesian maritime trade, with ports, vessels, commodities, companies and voyages joined by named links. Browse objects, pivot through the graph, run audited actions, and ask questions in plain Indonesian that the schema itself turns into SQL, no language model required, every step shown.</p>
       <p align="center"><code>Python</code> <code>SQLite</code> <code>networkx</code> <code>Graphviz</code> <code>Streamlit</code></p>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <a href="https://github.com/Avalon2222/gotham-lite">
         <img src="https://raw.githubusercontent.com/Avalon2222/gotham-lite/main/docs/screenshots/01_explorer.png" alt="Gotham Lite" />
       </a>
